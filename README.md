@@ -1,12 +1,16 @@
 # DesignOS
 
+![DesignOS cover](social-preview.png)
+
 **A smarter way to design and build digital products with AI.**
 
 DesignOS is a context-aware AI skill that brings professional product design principles, UX best practices and scalable design systems into AI-assisted design and development workflows.
 
 Built for designers, developers, founders and anyone creating digital products.
 
-**Version:** v0.40 — Initial public release planned.
+**Latest version:** v0.40 · [MIT License](LICENSE)
+
+[**Download DesignOS v0.40**](https://github.com/rehyan21/design-os/releases/download/v0.40/design-os-v0.40.zip) · [Release notes](https://github.com/rehyan21/design-os/releases/tag/v0.40)
 
 ## What can you create?
 
@@ -65,7 +69,7 @@ Instead of immediately generating a generic interface, DesignOS understands your
 
 DesignOS is designed for use with ChatGPT, Codex, Claude and Claude Code.
 
-The v0.40 package is not yet published. Once available, download it from [GitHub Releases](https://github.com/rehyan21/design-os/releases).
+Download the installable ZIP from [GitHub Releases](https://github.com/rehyan21/design-os/releases/latest). Choose **design-os-v0.40.zip** under Assets, not the automatically generated source archive. The complete original skill source is included in the ZIP.
 
 ### ChatGPT
 
@@ -128,6 +132,10 @@ Have an idea, found an issue or discovered a useful design resource?
 - Suggest new design principles or resources.
 - Report usability or compatibility problems.
 - Star the repository if you find it useful.
+
+## License
+
+DesignOS is distributed under the [MIT License](LICENSE). External resources linked in the skill retain their respective licenses and terms. See [CHANGELOG](CHANGELOG.md) and [CONTRIBUTING](CONTRIBUTING.md) for updates and contribution guidance.
 
 ## About
 
