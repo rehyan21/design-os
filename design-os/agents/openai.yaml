@@ -1,0 +1,14 @@
+interface:
+  display_name: DesignOS
+  short_description: Context-aware UX and product design systems
+  default_prompt: Use $design-os to discover the requirements and design a context-appropriate
+    digital product.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
