@@ -65,6 +65,33 @@ Instead of immediately generating a generic interface, DesignOS understands your
 5. **Design or build** — Create the experience in Figma or code, depending on the available tools.
 6. **Validate** — Review responsiveness, accessibility, states, edge cases and overall quality.
 
+### Interactive workflow preview
+
+These screenshots show a DesignOS simulation in ChatGPT. Available interactive controls depend on the host and model.
+
+**1. Project discovery** — Describe the project, choose a platform and provide design preferences.
+
+![Project discovery: project description and platform selection](docs/screenshots/discovery-platform.webp)
+
+<details>
+<summary>View more discovery questions</summary>
+
+![Project discovery: industry, audience, theme and color preferences](docs/screenshots/discovery-preferences.webp)
+
+![Project discovery: typography, design references and additional requirements](docs/screenshots/discovery-requirements.webp)
+
+</details>
+
+**2. Visual reference selection** — Review existing design references, preview their visual direction and choose the ones you prefer.
+
+![Visual reference selection with existing website previews and selectable cards](docs/screenshots/visual-references.webp)
+
+**3. Creative direction** — Choose relevant creative treatments and your preferred level of motion.
+
+![Creative direction questionnaire with animation, illustration and motion options](docs/screenshots/creative-direction.webp)
+
+*Reference thumbnails are shown for illustration; their designs and trademarks belong to their respective owners.*
+
 ## Installation
 
 DesignOS is designed for use with ChatGPT, Codex, Claude and Claude Code.
