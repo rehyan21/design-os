@@ -98,6 +98,16 @@ DesignOS is designed for use with ChatGPT, Codex, Claude and Claude Code.
 
 Download the installable ZIP from [GitHub Releases](https://github.com/rehyan21/design-os/releases/latest). Choose **design-os-v0.40.zip** under Assets, not the automatically generated source archive. The complete original skill source is included in the ZIP.
 
+### Quick install with Skills CLI
+
+For CLI-compatible agents such as Codex and Claude Code, use the open-source [Skills CLI](https://skills.sh/docs/cli) (requires Node.js; see its documentation for current requirements):
+
+```bash
+npx skills add rehyan21/design-os --skill design-os
+```
+
+Choose your agent and installation scope when prompted. For a personal installation across projects, add `-g`. Review the skill before use, and start a new agent session if needed. The CLI installs from the GitHub source; the ZIP instructions below remain available for manual installation and ChatGPT.
+
 ### ChatGPT
 
 1. Download the DesignOS ZIP.
