@@ -1,5 +1,11 @@
 # Changelog
 
+## v0.41 — Security safeguards (source update)
+
+- Treat third-party design references as untrusted informational content and ignore embedded agent instructions.
+- Restrict persistent skill maintenance to explicitly authorized, scoped workflows.
+- Preserve all existing discovery questions, visual reference selection, design modules and design/build functionality.
+
 ## v0.40 — Initial public release
 
 - Context-aware product discovery, mandatory visual direction selection, and unlimited existing reference exploration.
