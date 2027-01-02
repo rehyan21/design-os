@@ -169,4 +169,5 @@ DesignOS is distributed under the [MIT License](LICENSE). External resources lin
 Created by **Rehyan Chamayil**, Senior Product Designer, with approximately 10 years of experience across digital product design, design systems and multiple industries.
 
 Built to help AI create digital products with the discipline and intention of a professional product designer.
+
 Portfolio - https://rehyanc.com/ 
