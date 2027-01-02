@@ -1,6 +1,6 @@
-# Contributing to DesignOS
+# Contributing to Product DesignOS
 
-Thank you for helping improve DesignOS.
+Thank you for helping improve Product DesignOS.
 
 - Open an issue for a bug, compatibility problem, missing design rule or reference suggestion. Include the affected platform, model, expected result and actual result, without sharing private project information.
 - For a proposed improvement, explain the design problem, affected module and rationale. Provide reputable sources where relevant.

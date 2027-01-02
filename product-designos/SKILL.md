@@ -1,8 +1,8 @@
 ---
-name: design-os
+name: product-designos
 description: Design, review, or build context-specific websites, mobile apps, SaaS, dashboards, and digital products using reusable design systems, accessible interactions, responsive layouts, and comprehensive feedback and edge cases.
 ---
-# DesignOS
+# Product DesignOS
 Version: 0.41
 
 

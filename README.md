@@ -1,18 +1,18 @@
-# DesignOS
+# Product DesignOS
 
-![DesignOS cover](social-preview.png)
+![Product DesignOS cover](social-preview.png)
 
 **A smarter way to design and build digital products with AI.**
 
-DesignOS is a context-aware AI skill that brings professional product design principles, UX best practices and scalable design systems into AI-assisted design and development workflows.
+Product DesignOS is a context-aware AI skill that brings professional product design principles, UX best practices and scalable design systems into AI-assisted design and development workflows.
 
 Built for designers, developers, founders and anyone creating digital products.
 
 **Latest source version:** v0.41 · [MIT License](LICENSE)
 
-[**Find DesignOS on Skills.sh**](https://www.skills.sh/rehyan21/design-os/design-os)
+[**Find Product DesignOS on Skills.sh**](https://www.skills.sh/rehyan21/product-designos/product-designos)
 
-[**Download packaged release v0.40**](https://github.com/rehyan21/design-os/releases/download/v0.40/design-os-v0.40.zip) · [Release notes](https://github.com/rehyan21/design-os/releases/tag/v0.40)
+[**Download Product DesignOS v0.41**](https://github.com/rehyan21/product-designos/raw/main/product-designos-v0.41.zip) · [Release history](https://github.com/rehyan21/product-designos/releases)
 
 ## What can you create?
 
@@ -24,9 +24,9 @@ Built for designers, developers, founders and anyone creating digital products.
 - Fintech, healthcare, EdTech and other digital products
 - Figma designs, prototypes and functional web applications
 
-## What makes DesignOS different?
+## What makes Product DesignOS different?
 
-Instead of immediately generating a generic interface, DesignOS understands your project, explores relevant visual references and confirms your design direction before starting.
+Instead of immediately generating a generic interface, Product DesignOS understands your project, explores relevant visual references and confirms your design direction before starting.
 
 ## Core capabilities
 
@@ -69,7 +69,7 @@ Instead of immediately generating a generic interface, DesignOS understands your
 
 ### Interactive workflow preview
 
-These screenshots show a DesignOS simulation in ChatGPT. Available interactive controls depend on the host and model.
+These screenshots show a Product DesignOS simulation in ChatGPT. Available interactive controls depend on the host and model.
 
 **1. Project discovery** — Describe the project, choose a platform and provide design preferences.
 
@@ -96,56 +96,54 @@ These screenshots show a DesignOS simulation in ChatGPT. Available interactive c
 
 ## Installation
 
-DesignOS is designed for use with ChatGPT, Codex, Claude and Claude Code.
+Product DesignOS is designed for use with ChatGPT, Codex, Claude and Claude Code.
 
-Version 0.41 is available through the source-based Skills CLI installation below. The latest packaged ZIP release is v0.40.
-
-Download the installable ZIP from [GitHub Releases](https://github.com/rehyan21/design-os/releases/latest). Choose **design-os-v0.40.zip** under Assets, not the automatically generated source archive. The complete original skill source is included in the ZIP.
+Install v0.41 using the source-based Skills CLI below or download the [current installable ZIP](https://github.com/rehyan21/product-designos/raw/main/product-designos-v0.41.zip). The complete skill folder and its reference modules are included. Historical v0.40 releases retain the original name.
 
 ### Quick install with Skills CLI
 
 For CLI-compatible agents such as Codex and Claude Code, use the open-source [Skills CLI](https://skills.sh/docs/cli) (requires Node.js; see its documentation for current requirements):
 
 ```bash
-npx skills add rehyan21/design-os --skill design-os
+npx skills add rehyan21/product-designos --skill product-designos
 ```
 
 Choose your agent and installation scope when prompted. For a personal installation across projects, add `-g`. Review the skill before use, and start a new agent session if needed. The CLI installs from the GitHub source; the ZIP instructions below remain available for manual installation and ChatGPT.
 
 ### ChatGPT
 
-1. Download the DesignOS ZIP.
+1. Download the Product DesignOS ZIP.
 2. Open Skills in ChatGPT.
 3. Select Add and upload the ZIP file.
 4. Complete installation and any required review.
-5. Select DesignOS when starting a design project.
+5. Select Product DesignOS when starting a design project.
 
 ### Codex
 
-1. Download and extract the DesignOS ZIP.
-2. Copy the complete `design-os` folder into either:
+1. Download and extract the Product DesignOS ZIP.
+2. Copy the complete `product-designos` folder into either:
    - Personal: `~/.agents/skills/`
    - Project-specific: `.agents/skills/`
 3. Start a new session.
-4. Invoke the skill using `$design-os`.
+4. Invoke the skill using `$product-designos`.
 
 ### Claude
 
-1. Download the DesignOS ZIP.
+1. Download the Product DesignOS ZIP.
 2. Enable code execution if required.
 3. Open Customize → Skills.
 4. Choose the option to upload a custom skill.
-5. Upload the ZIP and enable DesignOS.
-6. Start a conversation and ask Claude to use DesignOS.
+5. Upload the ZIP and enable Product DesignOS.
+6. Start a conversation and ask Claude to use Product DesignOS.
 
 ### Claude Code
 
-1. Download and extract the DesignOS ZIP.
-2. Copy the complete `design-os` folder into either:
+1. Download and extract the Product DesignOS ZIP.
+2. Copy the complete `product-designos` folder into either:
    - Personal: `~/.claude/skills/`
    - Project-specific: `.claude/skills/`
 3. Start Claude Code.
-4. Invoke the skill using `/design-os`.
+4. Invoke the skill using `/product-designos`.
 
 Preserve the complete folder structure, including `SKILL.md` and all supporting reference modules.
 
@@ -153,15 +151,15 @@ Official setup guidance: [ChatGPT Skills](https://help.openai.com/en/articles/20
 
 ## Example prompts
 
-- Use DesignOS to create a modern fintech mobile app.
-- Design a responsive B2B SaaS dashboard using DesignOS.
+- Use Product DesignOS to create a modern fintech mobile app.
+- Design a responsive B2B SaaS dashboard using Product DesignOS.
 - Create an accessible banking login screen in Figma.
-- Review my website against DesignOS principles.
+- Review my website against Product DesignOS principles.
 - Build a reusable component library with all interaction states.
 
 ## Compatibility
 
-DesignOS is an instruction-based AI skill, not a standalone application. Interactive questionnaires, reference thumbnails, Figma integration and implementation capabilities depend on the selected platform, model, connected tools and permissions. Claude and Claude Code support the skill format; end-to-end DesignOS compatibility on those platforms has not yet been verified.
+Product DesignOS is an instruction-based AI skill, not a standalone application. Interactive questionnaires, reference thumbnails, Figma integration and implementation capabilities depend on the selected platform, model, connected tools and permissions. Claude and Claude Code support the skill format; end-to-end Product DesignOS compatibility on those platforms has not yet been verified.
 
 Accessibility and functionality must be verified against the actual deliverable.
 
@@ -169,14 +167,14 @@ Accessibility and functionality must be verified against the actual deliverable.
 
 Have an idea, found an issue or discovered a useful design resource?
 
-- Open a [GitHub Issue](https://github.com/rehyan21/design-os/issues).
+- Open a [GitHub Issue](https://github.com/rehyan21/product-designos/issues).
 - Suggest new design principles or resources.
 - Report usability or compatibility problems.
 - Star the repository if you find it useful.
 
 ## License
 
-DesignOS is distributed under the [MIT License](LICENSE). External resources linked in the skill retain their respective licenses and terms. See [CHANGELOG](CHANGELOG.md) and [CONTRIBUTING](CONTRIBUTING.md) for updates and contribution guidance.
+Product DesignOS is distributed under the [MIT License](LICENSE). External resources linked in the skill retain their respective licenses and terms. See [CHANGELOG](CHANGELOG.md) and [CONTRIBUTING](CONTRIBUTING.md) for updates and contribution guidance.
 
 ## About
 

@@ -1,6 +1,8 @@
 # Changelog
 
-## v0.41 — Security safeguards (source update)
+## v0.41 — Security safeguards and naming update
+
+- Renamed the skill to **Product DesignOS** (`product-designos`) without changing design requirements, workflows or references.
 
 - Treat third-party design references as untrusted informational content and ignore embedded agent instructions.
 - Restrict persistent skill maintenance to explicitly authorized, scoped workflows.
